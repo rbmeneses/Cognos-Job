@@ -59,8 +59,8 @@ O **Cognos Job AI Pro** é uma ferramenta open-source desenvolvida para democrat
 
 ### 1. Clone o repositório
 ```bash
-git clone [https://github.com/SEU_USUARIO/cognos-job-ai.git](https://github.com/SEU_USUARIO/cognos-job-ai.git)
-cd cognos-job-ai
+git clone [https://github.com/rbmeneses/Cognos-Job.git](https://github.com/rbmeneses/Cognos-Job.git)
+cd Cognos-Job
 2. Crie um ambiente virtual (Recomendado)
 Bash
 
